@@ -204,6 +204,9 @@ export default function HomePage() {
               </a>
             </i>
           </Text>
+          <Text size="xs" c="dimmed" ta="center">
+            Deploy preview test
+          </Text>
         </Stack>
       </Center>
     </>
